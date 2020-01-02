@@ -1,7 +1,7 @@
 # Description 
-This application is used to show a relation between a retailer and a supplier. So as a process, a retailer can log in into the portal which will list down all the products from a different supplier. Now he can make a request for the supplier of the required product.
+This application is used to show a relationship between a retailer and a supplier. As a process, a retailer can logged in the portal which will list down all the products from a different supplier. Now he can make a request for the supplier of the required product.
 
-Now when the supplier logs in in his account, he can see the requests from different venders. He can approve or delete the request. 
+Now supplier can view this request after login into his account, he can see the requests from different venders and has an ability to approve or delete the request. 
 
 Also, a supplier can edit his product details.
 
@@ -12,7 +12,22 @@ Also, a supplier can edit his product details.
  * Oauth
  * Reactjs
  * SASS
- * Webpack
+ * Webpack  
+ 
+# Security   
+### database security  
+few policies for database security.  
+1. One admin policy
+2. Use TLS/SSL
+3. LDAP protocol
+4. Role base autherization and authentication
+
+### API security 
+1. express rate limit 
+2. limit body payload
+3. use helmet library
+4. use mongo-sanitize and Xss-clean library
+5. two-way authentication and bcrypt 
 
 # User View  
 
@@ -70,26 +85,6 @@ Also, a supplier can edit his product details.
 5. An API connection to the backend  
    ![](https://github.com/rghvndr99/repo-code-snippet/blob/master/MERN/frontendServices.PNG) 
    ![](https://github.com/rghvndr99/repo-code-snippet/blob/master/supply%20chain/login%20service%20for%20facebook.png) 
-
-# Security   
-### database security  
-few policies for database security.  
-1. One admin policy
-2. Use TLS/SSL
-3. LDAP protocol
-4. Role base autherization and authentication
-
-### API security 
-1. express rate limit 
-2. limit body payload
-3. use helmet library
-4. use mongo-sanitize and Xss-clean library
-5. two-way authentication and bcrypt 
-
-
-
-
-
 
 
 
